@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 # Introducción — De la demo local al servicio
 
@@ -35,11 +35,11 @@ La API **no** reescribe el RAG ni el grafo. Solo los expone.
 | [02](./02_fastapi_basico.md) | FastAPI, uvicorn, Swagger, métodos, middleware, errores |
 | [03](./03_pydantic_y_contratos.md) | Path, Query, Body, Pydantic, `response_model` |
 | [04](./04_health_errores_y_env.md) | `/health`, errores HTTP, `.env`, `config.py` |
-| [05](./05_primera_api_fastapi.md) | Workout: primera API (repo GitHub) |
+| [05](./05_primera_api_fastapi/) | Workout: primera API (repo GitHub) |
 
-**Workout:** [`05_primera_api_fastapi`](./05_primera_api_fastapi.md) → [Sprint14_API_FastAPI](https://github.com/aie-online-tb/Sprint14_API_FastAPI) — CRUD + Pydantic en `/docs` (sin IA; eso es el bloque 2).
+**Workout:** [`05_primera_api_fastapi`](./05_primera_api_fastapi/) → [Sprint14_API_FastAPI](https://github.com/aie-online-tb/Sprint14_API_FastAPI) — CRUD + Pydantic en `/docs` (sin IA; eso es el bloque 2).
 
-**Fuera de este bloque (a propósito):** plantillas Jinja2, subida de ficheros, Flask, JWT. Docker → Sprint 15.
+**Fuera de este bloque (a propósito):** plantillas Jinja2, subida de ficheros, Flask. API key / observabilidad → Sprint 15. Docker / PaaS → Sprint 16. JWT hands-on no entra (en S15 solo se explica por qué usáis API key).
 
 ---
 
