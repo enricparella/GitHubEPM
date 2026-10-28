@@ -1,4 +1,4 @@
-![Cabecera](./assets/cabecera_thebridge.png)
+![Cabecera](../../../assets/cabecera_mlops.png)
 
 # Workout — API sobre agente cultural
 

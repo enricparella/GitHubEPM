@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 # Health, errores y variables de entorno
 
@@ -52,7 +52,7 @@ Nunca devolváis en el JSON:
 - connection strings con password,
 - tracebacks completos al cliente público.
 
-El detalle fino → logs del servidor (S16).
+El detalle fino → logs del servidor (S15).
 
 ### Handler global para manejar errores
 

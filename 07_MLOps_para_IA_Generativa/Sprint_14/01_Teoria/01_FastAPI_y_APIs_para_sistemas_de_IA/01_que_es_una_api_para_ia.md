@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 # Qué es una API para IA Generativa
 
@@ -60,7 +60,7 @@ Especificación clásica: [RFC 2616 §10](https://tools.ietf.org/html/rfc2616#se
 | **4xx** | Error del cliente | 400, 404, 422 validación |
 | **5xx** | Error del servidor | 500, 502, 503 |
 
-HTTPS (HTTP + TLS) cifra el canal. En local usaréis `http://127.0.0.1`; en la nube (S15) el PaaS suele dar HTTPS.
+HTTPS (HTTP + TLS) cifra el canal. En local usaréis `http://127.0.0.1`; en la nube (S16) el PaaS suele dar HTTPS.
 
 ---
 

@@ -9,7 +9,7 @@ Exponer un sistema de IA por **HTTP**, con contrato tipado y documentación auto
 | 2 | [FastAPI básico](./02_fastapi_basico.md) | uvicorn, Swagger, métodos, middleware, errores |
 | 3 | [Pydantic y contratos](./03_pydantic_y_contratos.md) | Path, Query, Body, `AskIn`/`AskOut`, CRUD estudio |
 | 4 | [Health, errores y env](./04_health_errores_y_env.md) | `/health`, HTTPException, `.env`, `config.py` |
-| 5 | [Primera API FastAPI](./05_primera_api_fastapi.md) | Stub → [repo workout](https://github.com/aie-online-tb/Sprint14_API_FastAPI) |
+| 5 | [Primera API FastAPI](./05_primera_api_fastapi/) | Stub → [repo workout](https://github.com/aie-online-tb/Sprint14_API_FastAPI) |
 
 **Workout:** [`01_primera_api_fastapi`](../../02_Workout/01_FastAPI_y_APIs_para_sistemas_de_IA/01_primera_api_fastapi.md) — mismo repo: CRUD GET/POST/PUT/DELETE + Pydantic (sin IA aún).
 

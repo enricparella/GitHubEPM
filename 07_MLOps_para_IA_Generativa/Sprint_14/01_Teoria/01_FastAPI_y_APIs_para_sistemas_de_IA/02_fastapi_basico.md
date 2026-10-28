@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 # FastAPI
 
@@ -238,7 +238,7 @@ async def validation_exception_handler(request: Request, exc: RequestValidationE
 1. Códigos HTTP adecuados (400, 404, 422, 500…).
 2. Mensajes claros al cliente.
 3. **No** filtrar API keys ni tracebacks completos.
-4. Registrar el detalle en logs del servidor (S16 profundiza).
+4. Registrar el detalle en logs del servidor (S15 profundiza observabilidad).
 
 ---
 
