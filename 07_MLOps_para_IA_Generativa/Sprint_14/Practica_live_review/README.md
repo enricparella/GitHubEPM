@@ -5,7 +5,7 @@ Práctica: **FastAPI + Pydantic + SQLModel** detrás de un **agente LangGraph de
 | Carpeta | Contenido |
 |---------|-----------|
 | [`01_api_backend_calidad_aire/`](01_api_backend_calidad_aire/) | Proyecto alumno (5 TODOs) |
-| [`01_api_backend_calidad_aire_SOLUTION/`](01_api_backend_calidad_aire_SOLUTION/) | Referencia del profesor |
+| [`01_api_backend_calidad_aire_SOLUTION/`](SOLUTION/01_api_backend_calidad_aire_SOLUTION/) | Referencia del profesor |
 
 ## Contrato HTTP
 

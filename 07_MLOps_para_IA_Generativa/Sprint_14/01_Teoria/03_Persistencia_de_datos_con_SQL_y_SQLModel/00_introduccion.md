@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 # Introducción — Persistencia en el backend de IA
 
@@ -21,7 +21,7 @@ En este bloque guardáis lo justo con **SQL** + **SQLModel** (ORM):
 | 4 | [Modelo mínimo](./04_modelo_minimo.md) | `Conversation` / `Message` del historial |
 | 5 | [Conectar desde FastAPI](./05_conectar_desde_fastapi.md) | `engine` + `DATABASE_URL` |
 | 6 | [Escribir y leer en el turno](./06_escribir_y_leer_en_el_turno.md) | `save_turn` + GET messages |
-| 7 | [API + historial SQLModel](./07_api_agente_historial_SQL_model.md) | Stub → [repo](https://github.com/aie-online-tb/Sprint14_API_FastAPI_SQLModel_Proyecto_MultiAgente_LangGraph_tarde_cultural) |
+| 7 | [API + historial SQLModel](./07_api_agente_historial_SQL_model/) | Stub → [repo](https://github.com/aie-online-tb/Sprint14_API_FastAPI_SQLModel_Proyecto_MultiAgente_LangGraph_tarde_cultural) |
 
 Si vais justos de tiempo: **02 → 03 → 04 → 06** (lo imprescindible para el workout / Live Review).
 

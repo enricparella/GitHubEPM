@@ -1,4 +1,4 @@
-![Cabecera](../../../../06_AI_Agents_Engineering/Sprint_11/assets/cabecera_thebridge.png)
+![Cabecera](../../assets/cabecera_mlops.png)
 
 ### [01_api_sobre_agente](https://github.com/aie-online-tb/Sprint14_API_FastAPI_Proyecto_MultiAgente_LangGraph_tarde_cultural)
 
