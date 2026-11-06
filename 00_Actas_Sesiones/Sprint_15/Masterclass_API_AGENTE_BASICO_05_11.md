@@ -1,6 +1,6 @@
-# Live Review 3 – Sprint 15: Production AI Systems
+# Masterclass – Sprint 15: API y Agente Básico
 
-> Clase impartida por Hugo. Sprint 15, sesión de jueves en formato Team Challenge.
+> Clase impartida por Hugo. Sprint 15, sesión de jueves en formato Masterclass.
 > Formato: apuntes breves con timestamps.
 
 ---
