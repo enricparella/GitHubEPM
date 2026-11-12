@@ -6,6 +6,8 @@
 
 **Entrega:** como tarde el **26/11 hasta las 23:59**.
 
+**Presentación:** viernes **4 de diciembre, de 16:00 a 18:00**.
+
 Publicar en equipo el **agente del Project Break 2**: una API REST con FastAPI (y su Swagger), el agente detrás de esa API, historial en **PostgreSQL**, imagen **Docker**, despliegue en **Render** y un **front** que consume la URL pública.
 
 Esta práctica integra MLOps para IA generativa:
@@ -442,6 +444,8 @@ Dejad el deploy para cuando `/ask` y el historial ya funcionen en local. Render 
 
 ## Presentación final (~10 min)
 
+**Fecha:** viernes 4 de diciembre, de 16:00 a 18:00.
+
 **Obligatoria.** En vivo o en **vídeo**. **Sólo se permite un vídeo por grupo.**
 
 Si presentáis en vivo, el vídeo de respaldo cubre un fallo de red o de cold start. Arrancad la URL un minuto antes: el free tier puede estar dormido.
@@ -488,6 +492,7 @@ Si presentáis en vivo, el vídeo de respaldo cubre un fallo de red o de cold st
 - [ ] Informe (dibujo, contrato, Postgres vs MemorySaver, prueba de vida, conclusiones de arquitectura/coste y de CI/CD, 3 fallos)
 - [ ] Presentación ~10 min (**sólo se permite un vídeo por grupo**)
 - [ ] Entrega hecha **antes del 26/11 a las 23:59**
+- [ ] Presentación el **viernes 4/12, de 16:00 a 18:00**
 
 ---
 
