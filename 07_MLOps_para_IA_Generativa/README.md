@@ -10,6 +10,6 @@ Pasas del sistema de IA **en local** (CLI / Streamlit) a un **servicio** listo p
 |--------|--------|------|---------|
 | **14** | AI APIs & Backend Services | FastAPI, integrar RAG/agente, SQL y SQLModel | [`Sprint_14/`](./Sprint_14/) |
 | **15** | Production AI Systems | Seguridad, robustez y observabilidad (en local) | [`Sprint_15/`](./Sprint_15/) |
-| **16** | Deployment & Cloud Systems | Docker, Render, Postgres gestionado, CI/CD | *(se publica al abrir el sprint)* |
+| **16** | Deployment & Cloud Systems | Docker, Render, Postgres gestionado, CI/CD | [`Sprint_16/`](./Sprint_16/) |
 
 **Prerrequisito:** módulo de agentes (Sprints 11–13) o, como mínimo, un contrato claro `responder` / `procesar_turno`.
