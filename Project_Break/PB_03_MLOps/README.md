@@ -4,7 +4,7 @@
 
 **Duración:** 2 semanas
 
-**Entrega:** como tarde el **26/11 hasta las 23:59**.
+**Entrega:** como tarde el **29/11 hasta las 23:59**.
 
 **Presentación:** viernes **4 de diciembre, de 16:00 a 18:00**.
 
@@ -60,7 +60,7 @@ Dejar el agente del PB2 como un servicio que:
 
 ## Entregables finales
 
-> **Fecha límite de entrega: 26/11, hasta las 23:59.** Con la URL del despliegue, el repositorio y el informe ya entregados a esa hora.
+> **Fecha límite de entrega: 29/11, hasta las 23:59.** Con la URL del despliegue, el repositorio y el informe ya entregados a esa hora.
 
 1. **Repositorio GitHub** desde el primer día, con código reproducible, `.env.example`, `.gitignore`, `Dockerfile` y README del equipo.
 2. **API en local y en Render**, con Swagger abierto en la URL pública.
@@ -491,7 +491,7 @@ Si presentáis en vivo, el vídeo de respaldo cubre un fallo de red o de cold st
 - [ ] README + `.env.example` + sin secretos
 - [ ] Informe (dibujo, contrato, Postgres vs MemorySaver, prueba de vida, conclusiones de arquitectura/coste y de CI/CD, 3 fallos)
 - [ ] Presentación ~10 min (**sólo se permite un vídeo por grupo**)
-- [ ] Entrega hecha **antes del 26/11 a las 23:59**
+- [ ] Entrega hecha **antes del 29/11 a las 23:59**
 - [ ] Presentación el **viernes 4/12, de 16:00 a 18:00**
 
 ---
